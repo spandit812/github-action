@@ -3,4 +3,11 @@ on:
   workflow_dispatch:
     branches:
       - main
-    
+jobs:
+  learn:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say Hello
+        run: echo "Hello"
+      - name: Show runner OS
+        run: echo "Runner OS is $RUNNER_OS"
