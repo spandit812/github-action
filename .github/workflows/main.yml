@@ -1,8 +1,6 @@
 name: Actions basic practice
 on:
   workflow_dispatch:
-    branches:
-      - main
 jobs:
   learn:
     runs-on: ubuntu-latest
