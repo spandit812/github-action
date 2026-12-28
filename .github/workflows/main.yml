@@ -1,6 +1,7 @@
 name: Actions basic practice
 
 on:
+  push: 
   workflow_dispatch:
 jobs:
   learn:
