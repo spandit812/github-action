@@ -18,10 +18,10 @@ jobs:
       - name: Find project file
         run: find . -name '*.csproj' -print
       - name: Restore dependecies
-        run: dotnet restore ./github-action/RunnerDemo.csproj
+        run: dotnet restore ./RunnerDemo.csproj
         
       - name: Build Project
-        run: dotnet build github-action/RunnerDemo.csproj --configuration Release --no-restore
+        run: dotnet build ./RunnerDemo.csproj --configuration Release --no-restore
         
       - name:  Run Project
-        run: dotnet run --project github-action/RunnerDemo.csproj --configuration Release --no-restore
+        run: dotnet run --project ./RunnerDemo.csproj --configuration Release --no-restore
