@@ -15,9 +15,12 @@ jobs:
         uses: actions/setup-dotnet@v6
         with:
           dotnet-version: '10.0.x'
+          
       - name: Restore dependecies
         run: dotnet restore github-action/RunnerDemo.csproj
+        
       - name: Build Project
         run: dotnet build github-action/RunnerDemo.csproj --configuration Release --no-restore
+        
       - name:  Run Project
         run: dotnet run --project github-action/RunnerDemo.csproj --configuration Release --no-restore
