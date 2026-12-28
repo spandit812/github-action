@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
 
 jobs:
-  learn:
+  Build & Run:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
