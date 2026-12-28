@@ -1,4 +1,6 @@
 name: Actions basic practice
 on:
   workflow_dispatch:
+    branches:
+      - main
     
