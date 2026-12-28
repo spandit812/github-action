@@ -1,0 +1,14 @@
+C:\Users\Shashikantpandit\RunnerDemo\bin\Debug\net10.0\RunnerDemo.exe
+C:\Users\Shashikantpandit\RunnerDemo\bin\Debug\net10.0\RunnerDemo.deps.json
+C:\Users\Shashikantpandit\RunnerDemo\bin\Debug\net10.0\RunnerDemo.runtimeconfig.json
+C:\Users\Shashikantpandit\RunnerDemo\bin\Debug\net10.0\RunnerDemo.dll
+C:\Users\Shashikantpandit\RunnerDemo\bin\Debug\net10.0\RunnerDemo.pdb
+C:\Users\Shashikantpandit\RunnerDemo\obj\Debug\net10.0\RunnerDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shashikantpandit\RunnerDemo\obj\Debug\net10.0\RunnerDemo.AssemblyInfoInputs.cache
+C:\Users\Shashikantpandit\RunnerDemo\obj\Debug\net10.0\RunnerDemo.AssemblyInfo.cs
+C:\Users\Shashikantpandit\RunnerDemo\obj\Debug\net10.0\RunnerDemo.csproj.CoreCompileInputs.cache
+C:\Users\Shashikantpandit\RunnerDemo\obj\Debug\net10.0\RunnerDemo.dll
+C:\Users\Shashikantpandit\RunnerDemo\obj\Debug\net10.0\refint\RunnerDemo.dll
+C:\Users\Shashikantpandit\RunnerDemo\obj\Debug\net10.0\RunnerDemo.pdb
+C:\Users\Shashikantpandit\RunnerDemo\obj\Debug\net10.0\RunnerDemo.genruntimeconfig.cache
+C:\Users\Shashikantpandit\RunnerDemo\obj\Debug\net10.0\ref\RunnerDemo.dll
