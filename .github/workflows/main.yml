@@ -11,3 +11,5 @@ jobs:
         run: echo "Hello"
       - name: Show runner OS
         run: echo "Runner OS is $RUNNER_OS"
+      - name: Show Current Directory
+        run: pwd
